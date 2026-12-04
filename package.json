@@ -1,7 +1,0 @@
-{
-  "name": "owned-git-source",
-  "version": "0.0.2",
-  "dependencies": {
-    "owned-inner": "git+ssh://git@ssrf-target.iad.github.net:80/owned-inner.git"
-  }
-}
